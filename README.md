@@ -1,11 +1,40 @@
-# SWE INTERVIEW TEST 
-THIS IS TO TEST YOUR SKILLS TO MEET OUR APP DEVELOPMENT REQUIREMENTS
+# Simple Card List Application
 
-1. Clone this repo to your local machine.
-2. Read `Assignment Requirements` carefully and follow it.
-4. Please commit your entire code to `your own Github repository` 
-5. On your repo, please add step-by-step instructions on how to launch (for both the Backend and Frontend) to the `README.md`
-6. Share your repo link with us via email.
+This is a full-stack web application, featuring a React frontend and a Node.js/Express backend, allowing users to view a responsive grid of products and delete them.
 
-HAPPY CODING! </br>
-A Round Entertainment
+## Step-by-Step Launch Instructions
+
+To run this project locally, you will need to start both the backend server and the frontend application in separate terminal windows.
+
+### 1. Launch the Backend
+Open your terminal, navigate to the `backend` folder, install the dependencies, and start the server.
+
+```bash
+cd backend
+npm install
+node index.js
+```
+*The backend server will start running on `http://localhost:5000`.*
+
+### 2. Launch the Frontend
+Open a **new, separate terminal window**, navigate to the `frontend` folder, install the dependencies, and start the React app.
+
+```bash
+cd frontend
+npm install
+npm start
+```
+*The frontend application will automatically open in your browser at `http://localhost:3000`.*
+
+---
+
+### Note on Data
+The product data is stored in-memory on the backend server. Deleting a product removes it from both the frontend UI and the backend array. 
+
+If you wish to reset the application and restore all deleted products, simply stop the backend server (`Ctrl + C`) and restart it (`node index.js`), then refresh your browser page.
+
+## Tech Stack
+* **Frontend:** React, Material UI, Axios
+* **Backend:** Node.js, Express.js
+
+*This project was developed as a technical assessment for A Round Entertainment.*
